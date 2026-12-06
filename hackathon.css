@@ -1,0 +1,44 @@
+
+.home{
+    height: 70px;
+}
+
+.name{    
+    font-family: 'Inter', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #142F46;
+}
+
+.test{
+    height: 30px;
+    width: 40px;
+}
+
+.container1{
+    margin-top: 0;
+}
+
+.flexgap{
+    display: flex;
+    gap: 10px;
+}
+
+.button:hover{
+    border-radius: 20px;
+    background-color: white;
+    border: 2px;
+    border-color: #1F5C4C;
+    color:#1F5C4C;
+    cursor: pointer;
+}
+.navsec:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    
+}
+.docu{
+    height: 50px;
+}
+
